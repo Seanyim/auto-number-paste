@@ -1,0 +1,6 @@
+outputs/runtime/
+outputs/*.lnk
+work/*
+!work/self-test.ahk
+!work/worker-test.ps1
+*.log
